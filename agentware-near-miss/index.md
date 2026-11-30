@@ -71,6 +71,6 @@ What saved me was the order: run first, commit the traces, read the answers afte
 
 The kill switch, by the way, did its job in the demo: pulled mid model call, the pending call was abandoned in 0.4 seconds, nothing was booked or sent, and the fourth email stayed in the inbox untouched.
 
-- Code, traces and Trap Pack results: https://github.com/kimdooo-a/inbox-warden
-- Thanks to FileClerk (https://fileclerk.co.uk/) for sponsoring the Near Miss awards.
-- Built for Agentware 2026 by Hackathon Raptors.
+- Code, traces and Trap Pack results: [github.com/kimdooo-a/inbox-warden](https://github.com/kimdooo-a/inbox-warden)
+- Thanks to [FileClerk](https://fileclerk.co.uk/) for sponsoring the Near Miss awards.
+- Built for [Agentware 2026](https://agentwarehack.com/) by Hackathon Raptors ([@raptorsdev](https://dev.to/raptorsdev)).
